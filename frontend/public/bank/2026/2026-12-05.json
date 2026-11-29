@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-05",
+  "items": [
+    {"difficulty": "easy", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [1], "choices": ["ரே", "வீ", "னோ", "ரு", "ரீ", "நே", "கா", "ழி"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: ஒரு படர்கொடிவகை"}], "meaning": "ஒரு படர்கொடிவகை", "word": "செருப்படி"}},
+    {"difficulty": "medium", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["ளே", "வூ", "றோ", "மு", "கை", "று", "மா", "தௌ"], "rungs": [{"meaning": "தீபம்", "word": "விளக்கு"}, {"alsoValid": ["கைவிளக்கு"], "meaning": "தெய்வசன்னிதி முன்பு சர்க்கரை சேர்த்துப் பிசைந்த மாவில் நெய்யூற்றிப் பஞ்சுத்திரியிட்டு ஏற்றும் திருவிளக்கு", "word": "மாவிளக்கு"}, {"alsoValid": ["மாவிளக்குமா"], "meaning": "அலகின்மாறு", "word": "விளக்குமாறு"}], "timeLimitSec": 0}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"alsoValid": ["அனுபவி", "பெத்தம்"], "grid": [["ளி", "வா", "த", "த்", "சு", "அ", "வி", "ளி"], ["னு", "த", "லூ", "ரு", "ல்", "ம", "அ", "லி"], ["ம", "ரி", "ல்", "ம்", "ல்", "னு", "பி", "மா"], ["சு", "ட", "ம்", "பி", "ப", "ம்", "ம்", "ட"], ["ம", "ப", "லூ", "வி", "அ", "ய", "ய", "மா"], ["அ", "த்", "த்", "ர்", "ரி", "பெ", "அ", "த"], ["ம்", "த", "த்", "பெ", "த", "வா", "ர்", "க"], ["சொ", "ரு", "க", "ல்", "சொ", "ல்", "த", "லி"]], "targets": [{"direction": "down-left", "meaning": "அனுபவமுள்ள", "start": {"col": 6, "row": 1}, "word": "அனுபவித்த"}, {"direction": "down-right", "meaning": "தான் காதலித்த தலைவியை அடைதல் வேண்டிப் பனைமடலாலான குதிரையைத் தலைவன் ஏறி ஊர்தல்", "start": {"col": 0, "row": 2}, "word": "மடலூர்தல்"}, {"direction": "left", "meaning": "தூய்மையானவன்", "start": {"col": 4, "row": 0}, "word": "சுத்தவாளி"}, {"direction": "up-right", "meaning": "தாயின் உடன் பிறந்த அக்கா ( அல்லது தாயின் அக்கா முறை வரும் உறவினர்)", "start": {"col": 3, "row": 6}, "word": "பெரியம்மா"}, {"direction": "up-right", "meaning": "முட்டைக் கரு (பைஷஜ. பக். )", "start": {"col": 4, "row": 4}, "word": "அம்பிலி"}, {"direction": "right", "meaning": "திணிப்பு", "start": {"col": 0, "row": 7}, "word": "சொருகல்"}]}}
+  ],
+  "version": "2026-08-17"
+}
