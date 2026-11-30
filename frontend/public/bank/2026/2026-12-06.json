@@ -1,0 +1,22 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-06",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: இ"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: இயல்பு"}], "meaning": "இயல்பு", "reveal": 0, "tiles": ["ற்", "ய", "இ", "கை"], "timeLimitSec": 0, "translationEn": "kind", "word": "இயற்கை"}},
+    {"difficulty": "medium", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: செ"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: சிவப்பு கமலம்"}], "meaning": "சிவப்பு கமலம்", "reveal": 0, "tiles": ["தா", "ம", "செ", "ந்", "ரை"], "timeLimitSec": 0, "translationEn": "red lotus", "word": "செந்தாமரை"}},
+    {"difficulty": "hard", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [1, 4], "choices": ["ய", "ட்", "ளி", "னி", "ற", "ம்", "தா", "க்"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: பறவை இனம்"}], "meaning": "பறவை இனம்", "translationEn": "tailorbird", "word": "தையல்சிட்டு"}}
+  ],
+  "theme": "theme-nature",
+  "version": "2026-08-17"
+}
