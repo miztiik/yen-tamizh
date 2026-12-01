@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-07",
+  "items": [
+    {"difficulty": "easy", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["வு", "மோ", "ட்", "கெ", "வே", "ண்", "கை", "வ"], "rungs": [{"meaning": "இடை", "word": "நடு"}, {"alsoValid": ["நடுகை", "நடுவு", "நடுவே", "நட்டு"], "meaning": "அலவன்", "word": "நண்டு"}, {"meaning": "மத்திய என்ற புறமொழிக்கு மாற்றாக உள்ள தமிழ் சொல்", "word": "நடுவண்"}], "timeLimitSec": 0}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: முற்றுந்தனிமை"}], "meaning": "முற்றுந்தனிமை", "word": "தன்னந்தனி"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"grid": [["ல்", "கு", "தி", "ங்", "கு", "மை", "மை", "ல்"], ["டி", "மூ", "மூ", "க்", "கு", "ச்", "ச", "ளி"], ["லா", "இ", "ங்", "ம", "தி", "கு", "க்", "ம"], ["அ", "டி", "கு", "க்", "தி", "ஆ", "ஆ", "ய"], ["ச", "ட்", "ன்", "ம", "ய", "இ", "டா", "ன்"], ["இ", "ச்", "நெ", "ட்", "டா", "ங்", "கு", "ல்"], ["ளி", "அ", "மை", "தி", "யி", "ல்", "லா", "யி"], ["நெ", "க்", "ள", "க", "இ", "ள", "க", "ல்"]], "targets": [{"direction": "right", "meaning": "அமைதியற்ற", "start": {"col": 1, "row": 6}, "word": "அமைதியில்லா"}, {"direction": "right", "meaning": "மூக்கினின்று வெளிப்படுஞ் சளி", "start": {"col": 2, "row": 1}, "word": "மூக்குச்சளி"}, {"direction": "left", "meaning": "சவுக்காரம்", "start": {"col": 5, "row": 3}, "word": "ஆதிக்குடி"}, {"direction": "right", "meaning": "அழகுகாட்டுகை", "start": {"col": 2, "row": 5}, "word": "நெட்டாங்கு"}, {"direction": "left", "meaning": "எமன்", "start": {"col": 5, "row": 4}, "word": "இயமன்"}, {"direction": "right", "meaning": "கரைதல்", "start": {"col": 4, "row": 7}, "word": "இளகல்"}]}}
+  ],
+  "version": "2026-08-17"
+}
