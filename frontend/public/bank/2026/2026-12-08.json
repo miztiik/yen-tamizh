@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-08",
+  "items": [
+    {"difficulty": "easy", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [1], "choices": ["லெ", "மீ", "ள", "ழி", "ரி", "ரா", "நு", "னை"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: ஆக்ஸிஜன்"}], "meaning": "ஆக்ஸிஜன்", "translationEn": "oxygen", "word": "பிராணவாயு"}},
+    {"difficulty": "medium", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["ணி", "ம்", "ன்", "ர்", "யெ", "தை", "க்", "ல்"], "rungs": [{"meaning": "நெருக்கமாக", "word": "அருக"}, {"alsoValid": ["அகரும்", "அருகணி", "அருகதை", "அருகம்", "அருகர்", "அருகல்"], "meaning": "அலைந்து கொண்டேயிருக்கும் சந்நியாசி", "word": "அருகன்"}, {"meaning": "அனலி", "word": "அருக்கன்"}], "timeLimitSec": 0}},
+    {"difficulty": "hard", "gameId": "crossword", "packId": "ta-core", "payload": {"cols": 5, "entries": [{"clue": "இளைய பெண் உடன்பிறப்புகள்; இளைய சகோதரிகள்", "direction": "across", "number": 3, "start": {"col": 0, "row": 1}, "word": "தங்கைமார்"}, {"clue": "பூ வகை", "direction": "across", "number": 4, "start": {"col": 0, "row": 3}, "word": "காகிதப்பூ"}, {"clue": "எது அடுத்தவருடையதோ", "direction": "across", "number": 5, "start": {"col": 0, "row": 5}, "word": "பிறருடைய"}, {"clue": "தூக்கம் கொள்ளும் நிலையைக் குறிப்பது.", "direction": "down", "number": 1, "start": {"col": 1, "row": 0}, "word": "தூங்குகின்ற"}, {"clue": "ஆகாய மார்க்கத்தின் வழியாக ஏற்படுத்தும் படையெடுப்பு.", "direction": "down", "number": 2, "start": {"col": 3, "row": 0}, "word": "விமானப்படை"}], "rows": 6}}
+  ],
+  "version": "2026-08-17"
+}
