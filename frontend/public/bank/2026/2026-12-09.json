@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-09",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 1, "kind": "category", "text": "வகை: கலை"}, {"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: க"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: காதை"}], "meaning": "காதை", "reveal": 0, "tiles": ["க", "தை", "வி"], "timeLimitSec": 0, "translationEn": "Poem", "word": "கவிதை"}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: வேட்டுவர் வீடு"}], "meaning": "வேட்டுவர் வீடு", "word": "வேட்டக்குடி"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"grid": [["ண்", "த", "ர", "நா", "னா", "தே", "சி", "ன்"], ["கு", "ள", "க", "ன்", "ப்", "க", "இ", "க"], ["ள", "பா", "த", "பூ", "சை", "ண", "து", "பா"], ["பு", "சி", "சி", "சி", "க", "ப்", "ண", "நா"], ["னா", "று", "ப்", "ர", "று", "பொ", "பொ", "பூ"], ["தே", "கொ", "கு", "று", "ண", "ழு", "ண்", "பு"], ["சை", "ம்", "ழு", "க", "ன்", "து", "து", "கு"], ["டை", "பு", "இ", "ர", "ண்", "டை", "ம்", "கொ"]], "targets": [{"direction": "down", "meaning": "நொடிப்பொழுது", "start": {"col": 5, "row": 1}, "word": "கணப்பொழுது"}, {"direction": "down", "meaning": "சிறுகிளை", "start": {"col": 1, "row": 3}, "word": "சிறுகொம்பு"}, {"direction": "right", "meaning": "எலியால்", "start": {"col": 2, "row": 7}, "word": "இரண்டை"}, {"direction": "right", "meaning": "இளைஞன்", "start": {"col": 0, "row": 1}, "word": "குளகன்"}, {"direction": "right", "meaning": "வணிகர்வகை ( 682.)", "start": {"col": 3, "row": 0}, "word": "நானாதேசி"}, {"direction": "right", "meaning": "பாதபூஜை", "start": {"col": 1, "row": 2}, "word": "பாதபூசை"}]}}
+  ],
+  "version": "2026-08-17"
+}

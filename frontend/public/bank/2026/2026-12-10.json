@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-10",
+  "items": [
+    {"difficulty": "easy", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [3], "choices": ["வை", "னே", "பூ", "ம்", "லெ", "ள", "ழி", "கி"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: அங்காரம்"}], "meaning": "அங்காரம்", "translationEn": "annoyance", "word": "காட்டம்"}},
+    {"difficulty": "medium", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["ட", "ம்", "லௌ", "ழா", "றா", "ஓ", "ண", "உ"], "rungs": [{"meaning": "அடிப்படை", "word": "ஆரம்ப"}, {"alsoValid": ["ஆபரணம்"], "meaning": "ஆதி", "word": "ஆரம்பம்"}, {"meaning": "பகட்டு", "word": "ஆடம்பரம்"}], "timeLimitSec": 0}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"alsoValid": ["அசத்தி", "சத்தியம்", "பாட்டன்"], "grid": [["மு", "ன்", "க", "ல", "சா", "வா", "த்", "க்"], ["வா", "ளா", "ம்", "ட", "க", "ப்", "ற்", "ல"], ["ச", "அ", "ச", "த்", "தி", "ய", "ம்", "சா"], ["க", "டை", "மு", "ற்", "று", "த்", "தொ", "டை"], ["சி", "ட்", "ளா", "க", "க்", "ம", "தி", "ல"], ["த்", "தொ", "அ", "ப்", "பா", "ட்", "ட", "ன்"], ["அ", "ம", "ன்", "ம்", "க", "ல", "ல்", "க"], ["ய", "ன்", "ட்", "அ", "ட்", "ல்", "க", "சி"]], "targets": [{"direction": "right", "meaning": "பொய்", "start": {"col": 1, "row": 2}, "word": "அசத்தியம்"}, {"direction": "right", "meaning": "தந்தையின் பாட்டன்", "start": {"col": 2, "row": 5}, "word": "அப்பாட்டன்"}, {"direction": "left", "meaning": "குடியாட்சி", "start": {"col": 5, "row": 4}, "word": "மக்களாட்சி"}, {"direction": "right", "meaning": "அளவடி நான்குசீர்க்கண்ணும் மோனை முதலாயின வரத் தொடுப்பது ( 723, உரை.)", "start": {"col": 2, "row": 3}, "word": "முற்றுத்தொடை"}, {"direction": "left", "meaning": "மலை", "start": {"col": 7, "row": 6}, "word": "கல்லகம்"}, {"direction": "left", "meaning": "பேச்சுத்திறமையுள்ளோன்", "start": {"col": 5, "row": 0}, "word": "வாசாலகன்"}]}}
+  ],
+  "version": "2026-08-17"
+}

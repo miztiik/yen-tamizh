@@ -124,7 +124,9 @@
     {"date": "2026-12-05", "itemCount": 3},
     {"date": "2026-12-06", "itemCount": 3},
     {"date": "2026-12-07", "itemCount": 3},
-    {"date": "2026-12-08", "itemCount": 3}
+    {"date": "2026-12-08", "itemCount": 3},
+    {"date": "2026-12-09", "itemCount": 3},
+    {"date": "2026-12-10", "itemCount": 3}
   ],
   "version": "2026-08-13"
 }
