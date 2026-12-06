@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-12",
+  "items": [
+    {"difficulty": "easy", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["ட", "சோ", "று", "ஊ", "ன்", "ம்", "ற", "மா"], "rungs": [{"meaning": "அரசன்", "word": "மன்"}, {"alsoValid": ["ஊமன்", "சோமன்", "மடன்", "மன்று", "மாமன்"], "meaning": "தேற்றப்பொருளைத் தரும் இடைச்சொல் - தொல்காப்பியம் 2-7-17", "word": "மன்ற"}, {"alsoValid": ["மன்றன்"], "meaning": "அவை", "word": "மன்றம்"}], "timeLimitSec": 0}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "meaning": "செப்புக்காசு", "translationEn": "copper", "word": "செப்புக்காசு"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"grid": [["ய", "ர", "க", "ர்", "த", "டி", "ய", "மு"], ["ன்", "கா", "மு", "டி", "வ", "க்", "த", "ம்"], ["ர", "க்", "சௌ", "மா", "ய", "ற்", "பெ", "மு"], ["கா", "ண", "று", "ர", "பெ", "சை", "சை", "ன்"], ["ண", "ப", "ன்", "ய", "மா", "க்", "அ", "வ"], ["ப", "த", "ர்", "ர்", "சை", "த", "வ", "ய"], ["ர", "சௌ", "ஊ", "ய", "ம", "கா", "ம்", "க"], ["று", "ன்", "ம", "ர்", "ஊ", "ர", "அ", "ற்"]], "targets": [{"direction": "down-left", "meaning": "அவயவியான முழுப்பொருளைக் குறிக்கும் பெயர் ( 281.)", "start": {"col": 7, "row": 0}, "word": "முதற்பெயர்"}, {"direction": "left", "meaning": "ஊர்ப்பொதுவிடம்", "start": {"col": 4, "row": 7}, "word": "ஊர்மன்று"}, {"direction": "down-right", "meaning": "சூரிய கதியினால் ஏற்படும் மாதம்", "start": {"col": 2, "row": 2}, "word": "சௌரமாதம்"}, {"direction": "up", "meaning": "செல்வந்த", "start": {"col": 1, "row": 4}, "word": "பணக்கார"}, {"direction": "up-left", "meaning": "கலிப்பாவின் உறுப்புகளுள் ஒன்றான அம்போதரங்கம்", "start": {"col": 6, "row": 4}, "word": "அசையடி"}, {"direction": "up", "meaning": "கீழ்மகன்", "start": {"col": 7, "row": 6}, "word": "கயவன்"}]}}
+  ],
+  "version": "2026-08-17"
+}
