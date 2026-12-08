@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-14",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: மூ"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: முகம்"}], "meaning": "முகம்", "reveal": 0, "tiles": ["சி", "மூ", "ஞ்"], "timeLimitSec": 0, "translationEn": "chop", "word": "மூஞ்சி"}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: அடிமடையன்"}], "meaning": "அடிமடையன்", "translationEn": "tommy-rot", "word": "அடிமுட்டாள்"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"grid": [["ட", "ரு", "ம்", "வி", "பெ", "கை", "பா", "பூ"], ["ய", "தி", "செ", "ம்", "க", "ளா", "வி", "வி"], ["க", "டு", "ட்", "பூ", "ற்", "வி", "ண்", "பெ"], ["க", "டி", "கை", "வெ", "ண்", "பா", "ப", "ந்"], ["றை", "ப", "ப்", "வி", "செ", "றை", "ற்", "ம"], ["க", "வி", "ல்", "ட", "தி", "ந்", "ரு", "ம"], ["வி", "டு", "டு", "பெ", "ய", "ரி", "ய", "ட்"], ["ல்", "பூ", "ய", "டி", "ரி", "ப்", "வெ", "ளா"]], "targets": [{"direction": "right", "meaning": "நாழிகை வெண்பா , தேவரிடத்தும் அரசரிடத்தும் நிகழுஞ்செயல் கடிகையளவிலே தோன்றி நடப்பதாக முப்பத்திரண்டு வெண்பாவாற் சொல்லப்படுவது", "start": {"col": 0, "row": 3}, "word": "கடிகைவெண்பா"}, {"direction": "left", "meaning": "வசியமருந்து கொடுக்கை", "start": {"col": 7, "row": 5}, "word": "மருந்திடல்"}, {"direction": "left", "meaning": "செவிப்பறை = செவி + பறை", "start": {"col": 4, "row": 4}, "word": "செவிப்பறை"}, {"direction": "left", "meaning": "காண்க : பூட்டுவிற்பொருள்கோள் . கத்தரிவகை", "start": {"col": 5, "row": 2}, "word": "விற்பூட்டு"}, {"direction": "right", "meaning": "பெயர்பெற்ற", "start": {"col": 3, "row": 6}, "word": "பெயரிய"}, {"direction": "left", "meaning": "சூழ்ந்தவிடம்", "start": {"col": 6, "row": 1}, "word": "விளாகம்"}]}}
+  ],
+  "version": "2026-08-17"
+}
