@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-15",
+  "items": [
+    {"difficulty": "easy", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [0], "choices": ["ஞா", "ஒ", "கெ", "யௌ", "தொ", "பா", "கொ", "ஏ"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: குழந்தைப் பருவம்"}], "meaning": "குழந்தைப் பருவம்", "translationEn": "childhood", "word": "பால்யம்"}},
+    {"difficulty": "medium", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["ல", "ட", "ழு", "லி", "ல்", "ரு", "நோ", "ண"], "rungs": [{"meaning": "இற", "word": "மங்கு"}, {"alsoValid": ["மங்குலி", "மங்குல்", "மடங்கு", "மணங்கு", "மலங்கு", "மழுங்கு"], "meaning": "இடம்", "word": "மருங்கு"}, {"meaning": "தொந்தி", "word": "மருங்குல்"}], "timeLimitSec": 0}},
+    {"difficulty": "hard", "gameId": "crossword", "packId": "ta-core", "payload": {"cols": 5, "entries": [{"clue": "மலையின் உச்சி; மலையுச்சி", "direction": "across", "number": 3, "start": {"col": 0, "row": 1}, "word": "உச்சிமலை"}, {"clue": "எழுபத்திரண்டு மேள கர்த்தாக்களு ளொன்று. (சங். சந். 47.)", "direction": "across", "number": 4, "start": {"col": 0, "row": 3}, "word": "கவாம்போதி"}, {"clue": "ஒரு துக்கக்குறிப்பு (சீவக சிந்தாமணி )", "direction": "across", "number": 5, "start": {"col": 0, "row": 5}, "word": "அம்மனையோ"}, {"clue": "மூச்சு வெளிவிடுகை", "direction": "down", "number": 1, "start": {"col": 1, "row": 0}, "word": "நிச்சுவாசம்"}, {"clue": "மதக்கொள்கைகளை உணர்த்துகை", "direction": "down", "number": 2, "start": {"col": 3, "row": 0}, "word": "சமயபோதனை"}], "rows": 6}}
+  ],
+  "version": "2026-08-17"
+}
