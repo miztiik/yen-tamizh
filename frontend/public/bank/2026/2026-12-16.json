@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-16",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: தா"}], "meaning": "விலங்குகள் ஏதும் இழுத்துச் செல்லாமல் தானே உந்தப்பெற்று செல்லும் வண்டி. இவ்வண்டி நகர்வதற்கான உந்துவிசையை மின்சாரம் அல்லது வேதியியல் வினையால் பெறும் ஆற்றல் போன்ற ஏதேனும் ஒருவகையான ஆற்றல் தருகின்றது. மிகப்பெருபான்மையான தானுந்துகள் பெட்ரோலியம் (எரியெண்ணெய் அல்லது கன்னெய்) எரிப்பால் உந்தப்பெறும் உள்ளெரி பொறியால் இயங்குகின்றன (2010 ஆம் ஆண்டு)", "reveal": 0, "tiles": ["து", "ந்", "தா", "னு"], "timeLimitSec": 0, "translationEn": "automobile", "word": "தானுந்து"}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: உப்பளம்"}], "meaning": "உப்பளம்", "translationEn": "backwater", "word": "உப்பங்கழி"}},
+    {"difficulty": "hard", "gameId": "crossword", "packId": "ta-core", "payload": {"cols": 5, "entries": [{"clue": "விழா முரசு ( 5, 141, உரை.)", "direction": "across", "number": 3, "start": {"col": 0, "row": 1}, "word": "மணமுரசு"}, {"clue": "குபேரனது நவநிதி யிலொன்று", "direction": "across", "number": 4, "start": {"col": 0, "row": 3}, "word": "முகுந்தம்"}, {"clue": "குளிர்ச்சியான", "direction": "across", "number": 5, "start": {"col": 0, "row": 5}, "word": "சில்லென்ற"}, {"clue": "மனம் பொருந்துதல்", "direction": "down", "number": 1, "start": {"col": 1, "row": 0}, "word": "இணங்குதல்"}, {"clue": "பொறுப்பு வகிப்போன்", "direction": "down", "number": 2, "start": {"col": 3, "row": 0}, "word": "துரந்தரன்"}], "rows": 6}}
+  ],
+  "version": "2026-08-17"
+}
