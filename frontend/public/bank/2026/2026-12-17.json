@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-17",
+  "items": [
+    {"difficulty": "easy", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [1], "choices": ["ன", "ரா", "சா", "லி", "து", "னே", "ரி", "மா"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: இசைத்த"}], "meaning": "இசைத்த", "translationEn": "resonant", "word": "ஒலித்த"}},
+    {"difficulty": "medium", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["ய", "க்", "தி", "கா", "வௌ", "சா", "ச", "ங்"], "rungs": [{"meaning": "அனா", "word": "அகரம்"}, {"alsoValid": ["அக்கரம்", "அதிகரம்", "அயகரம்", "அரக்கம்", "அரசகம்", "அரசாகம்"], "meaning": "அவை", "word": "அரங்கம்"}, {"alsoValid": ["அகங்காரம்", "அரசங்கம்"], "meaning": "அரசாட்சி", "word": "அரசாங்கம்"}], "timeLimitSec": 0}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"grid": [["கு", "யா", "கு", "வி", "ந்", "த", "கி", "மு"], ["த்", "ப்", "அ", "தை", "சி", "ம", "த்", "சி"], ["தி", "த", "றை", "சு", "த்", "ன்", "த", "சை"], ["ன்", "ந்", "அ", "வ", "தி", "வி", "நெ", "ல்"], ["ன்", "ய", "சை", "தீ", "ர", "யா", "ந்", "த"], ["ய", "றி", "யா", "ப்", "வ", "மு", "ம்", "தீ"], ["கி", "ய", "ம", "த", "தை", "ர", "றை", "ப்"], ["சு", "சை", "ல்", "ம்", "நெ", "றி", "மு", "றை"]], "targets": [{"direction": "down", "meaning": "பலவகையில் வேதனைப்படுத்துதல்/துன்புறுத்தல்; வதை, வதம், கொடுமை, கொல்லாக்கொலை, குரூரவதை", "start": {"col": 4, "row": 1}, "word": "சித்திரவதை"}, {"direction": "down", "meaning": "சிறிதும் அசைவின்றி", "start": {"col": 2, "row": 3}, "word": "அசையாமல்"}, {"direction": "right", "meaning": "ஒன்றன்மேல் ஒன்றாகக் குவிக்கப்பட்ட", "start": {"col": 2, "row": 0}, "word": "குவிந்த"}, {"direction": "up", "meaning": "இன்பந்துய்ப்பவன்", "start": {"col": 0, "row": 7}, "word": "சுகியன்"}, {"direction": "down", "meaning": "இராகவகையு ளொன்று ( இராக. 47.)", "start": {"col": 3, "row": 4}, "word": "தீப்தம்"}, {"direction": "right", "meaning": "ஒழுங்கு", "start": {"col": 4, "row": 7}, "word": "நெறிமுறை"}]}}
+  ],
+  "version": "2026-08-17"
+}
