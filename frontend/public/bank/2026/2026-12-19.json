@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-19",
+  "items": [
+    {"difficulty": "easy", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["ரோ", "சோ", "ம்", "லூ", "யை", "ழ", "த்", "மா"], "rungs": [{"meaning": "ஊழ்", "word": "நியதி"}, {"meaning": "பொன்", "word": "நிதியம்"}, {"meaning": "அழியாமை", "word": "நித்தியம்"}], "timeLimitSec": 0}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: அகத்துக்காரி"}], "meaning": "அகத்துக்காரி", "translationEn": "housewife", "word": "வீட்டுக்காரி"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"alsoValid": ["சமரம்"], "grid": [["ய", "லா", "ழி", "மொ", "றை", "நி", "றை", "நி"], ["ம்", "உ", "டை", "ய", "வ", "ன்", "க", "கா"], ["ய", "கா", "ம", "ம்", "த", "ம்", "ணி", "ம்"], ["த", "ம்", "ய", "ர", "றை", "ய", "கா", "நே"], ["ஆ", "மி", "ச", "ம", "வ", "ணி", "ர", "ம"], ["ம்", "ழி", "ப", "ச", "ம்", "மொ", "ம்", "டை"], ["ர", "உ", "ஆ", "லா", "ன்", "க", "ர", "நி"], ["கா", "உ", "ல", "ப", "மி", "நே", "ல", "கா"]], "targets": [{"direction": "up", "meaning": "சிவப்பு நிற பூக்களைக் கொடுக்கக்கூடிய ஒருவகை மரம்", "start": {"col": 3, "row": 7}, "word": "பலாசமரம்"}, {"direction": "right", "meaning": "உரிமையாளர்", "start": {"col": 1, "row": 1}, "word": "உடையவன்"}, {"direction": "down", "meaning": "கோங்கு", "start": {"col": 6, "row": 1}, "word": "கணிகாரம்"}, {"direction": "up", "meaning": "திப்பிலி", "start": {"col": 0, "row": 4}, "word": "ஆதயம்"}, {"direction": "left", "meaning": "ராவணனின் உறவினன் மேலும் ஹனுமானால் கொல்லப்பட்ட ஒரு ராட்சசன்", "start": {"col": 7, "row": 7}, "word": "காலநேமி"}, {"direction": "left", "meaning": "பயன்கள் தவறாத வாக்கு; நிறைவேறும் வாக்கு", "start": {"col": 5, "row": 0}, "word": "நிறைமொழி"}]}}
+  ],
+  "version": "2026-08-17"
+}
