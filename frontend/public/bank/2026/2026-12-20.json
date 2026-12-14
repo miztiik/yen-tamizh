@@ -1,0 +1,22 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-20",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: க"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: எண்கு"}], "meaning": "எண்கு", "reveal": 0, "tiles": ["டி", "ர", "க"], "timeLimitSec": 0, "translationEn": "Bear", "word": "கரடி"}},
+    {"difficulty": "medium", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [3], "choices": ["த்", "தோ", "ட", "ரு", "சா", "கோ", "ன்", "வே"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: பெருக்கான்"}], "meaning": "பெருக்கான்", "translationEn": "bandicoot", "word": "பெருச்சாளி"}},
+    {"difficulty": "hard", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [1, 3], "choices": ["த்", "ன்", "கி", "ள", "ர்", "ழ்", "ம", "ப்"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: சிரல்"}], "meaning": "சிரல்", "translationEn": "fishhawk", "word": "மீன்கொத்தி"}}
+  ],
+  "theme": "theme-nature",
+  "version": "2026-08-17"
+}
