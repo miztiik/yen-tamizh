@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-21",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: வ"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: சுட்ட"}], "meaning": "சுட்ட", "reveal": 0, "tiles": ["ட", "ண்", "வ", "ற"], "timeLimitSec": 0, "translationEn": "Dry", "word": "வறண்ட"}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: கொல்லப்படும் இடம்"}], "meaning": "கொல்லப்படும் இடம்", "translationEn": "butchery", "word": "கொலைக்களம்"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"alsoValid": ["ஏற்படு"], "grid": [["கி", "ப", "ஏ", "ற்", "ப", "டு", "ம்", "ச"], ["ரு", "ற்", "டு", "ல்", "ம்", "க்", "ற்", "ல்"], ["இ", "ரு", "வா", "ம்", "டு", "கு", "ற", "ற"], ["கி", "வா", "ழ", "கி", "ண", "ற்", "ன்", "ரி"], ["ரி", "ற்", "ன்", "ன்", "ழ", "கி", "ண", "ப"], ["க", "பி", "ழ", "சு", "க்", "நா", "கு", "ச"], ["நா", "இ", "ம்", "ள", "சு", "ள", "ன்", "ற்"], ["பி", "ரி", "பி", "கி", "ற", "ற", "ஏ", "க"]], "targets": [{"direction": "up-right", "meaning": "மனமுடைந்து போன", "start": {"col": 2, "row": 7}, "word": "பிளக்கின்ற"}, {"direction": "right", "meaning": "விளையும்", "start": {"col": 2, "row": 0}, "word": "ஏற்படும்"}, {"direction": "down-left", "meaning": "குணவான்", "start": {"col": 7, "row": 0}, "word": "சற்குணன்"}, {"direction": "up-right", "meaning": "கிறுகிறுப்பு", "start": {"col": 3, "row": 5}, "word": "சுழற்றல்"}, {"direction": "right", "meaning": "நாமிருவரும்", "start": {"col": 0, "row": 2}, "word": "இருவாம்"}, {"direction": "up", "meaning": "செப்பமான நடையுடையவள்", "start": {"col": 0, "row": 6}, "word": "நாகரிகி"}]}}
+  ],
+  "version": "2026-08-17"
+}
