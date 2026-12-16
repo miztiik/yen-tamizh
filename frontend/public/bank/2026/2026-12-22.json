@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-22",
+  "items": [
+    {"difficulty": "easy", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [2], "choices": ["ப", "நீ", "ம", "ரா", "ரெ", "தூ", "மை", "க்"], "hints": [{"cost": 1, "kind": "category", "text": "வகை: கூடம்"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: கம்பளி"}], "meaning": "கம்பளி", "translationEn": "Carpet", "word": "கம்பளம்"}},
+    {"difficulty": "medium", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["அ", "பு", "டை", "த", "ப", "ந", "து", "தி"], "rungs": [{"meaning": "அலங்கரித்தல்", "word": "கைத்தல்"}, {"alsoValid": ["அகைத்தல்", "தகைத்தல்", "திகைத்தல்", "நகைத்தல்", "பகைத்தல்", "புகைத்தல்"], "meaning": "இடித்தல்", "word": "துகைத்தல்"}, {"meaning": "விட்டொழிதல்", "word": "கைதுடைத்தல்"}], "timeLimitSec": 0}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"alsoValid": ["தாங்கல்", "தாயகம்"], "grid": [["ல்", "வ", "ப்", "எ", "ன்", "ன", "வ", "ன்"], ["தி", "ணை", "பொ", "ன்", "வ", "ய", "ளை", "இ"], ["மி", "பொ", "கை", "தி", "இ", "எ", "ன்", "ழை"], ["ன்", "ய்", "ன்", "த்", "ரு", "ய்", "தா", "மி"], ["னி", "ம்", "வ", "ரு", "தா", "ந்", "ன", "ங்"], ["ணை", "மை", "த்", "ய", "கை", "ங்", "தி", "னி"], ["ப்", "ன்", "க", "மை", "ந்", "பு", "க", "ழை"], ["பு", "ம்", "ன்", "ளை", "பொ", "ணை", "தி", "ல்"]], "targets": [{"direction": "down-right", "meaning": "கையால் தாங்கி நிற்கை", "start": {"col": 2, "row": 2}, "word": "கைத்தாங்கல்"}, {"direction": "down", "meaning": "மின்னாற்றலால் இயங்கும் பொருள்களை மின்கம்பியால் இணைப்பது", "start": {"col": 0, "row": 2}, "word": "மின்னிணைப்பு"}, {"direction": "left", "meaning": "இளையோன்", "start": {"col": 7, "row": 1}, "word": "இளையவன்"}, {"direction": "right", "meaning": "எனக்குரியவன்", "start": {"col": 3, "row": 0}, "word": "என்னவன்"}, {"direction": "down-right", "meaning": "அழகிய ஆபரணம் அணிந்தவள் பெண்", "start": {"col": 3, "row": 2}, "word": "திருந்திழை"}, {"direction": "down", "meaning": "பொய்", "start": {"col": 1, "row": 2}, "word": "பொய்ம்மை"}]}}
+  ],
+  "version": "2026-08-17"
+}
