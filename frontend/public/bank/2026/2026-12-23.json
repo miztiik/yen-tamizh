@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-23",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"alsoValid": ["கமம்"], "attempts": 3, "hints": [{"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: ம"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: இன்பம்"}], "meaning": "இன்பம்", "reveal": 0, "tiles": ["க", "ம்", "ம"], "timeLimitSec": 0, "word": "மகம்"}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: களிப்பு"}], "meaning": "களிப்பு", "word": "துள்ளாட்டம்"}},
+    {"difficulty": "hard", "gameId": "crossword", "packId": "ta-core", "payload": {"cols": 5, "entries": [{"clue": "தெய்வ கிருபை", "direction": "across", "number": 3, "start": {"col": 0, "row": 1}, "word": "திருவருள்"}, {"clue": "கலிப்பாவகை", "direction": "across", "number": 4, "start": {"col": 0, "row": 3}, "word": "உறழ்கலி"}, {"clue": "நான்முகன்; பிரமன்", "direction": "across", "number": 5, "start": {"col": 0, "row": 5}, "word": "திசைமுகன்"}, {"clue": "வசைபோன்ற வாழ்த்து", "direction": "down", "number": 1, "start": {"col": 1, "row": 0}, "word": "இருபுறவசை"}, {"clue": "அனைவரும் ஒரே கருத்தாக", "direction": "down", "number": 2, "start": {"col": 3, "row": 0}, "word": "ஒருமுகமாக"}], "rows": 6}}
+  ],
+  "version": "2026-08-17"
+}
