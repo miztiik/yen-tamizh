@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-24",
+  "items": [
+    {"difficulty": "easy", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["ய", "ச", "யை", "சி", "த", "அ", "பூ", "பு"], "rungs": [{"meaning": "வணக்கம்", "word": "வந்தி"}, {"alsoValid": ["சிவந்தி", "பூவந்தி", "வசந்தி", "வதந்தி", "வந்தியை"], "meaning": "சத்தபுரியு ளொன்றாகிய உச்சயினி(பிங்கல நிகண்டு )", "word": "அவந்தி"}, {"meaning": "ஒருசிவத்தலம்", "word": "அயவந்தி"}], "timeLimitSec": 0}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: இசைப்பாட்டு"}], "meaning": "இசைப்பாட்டு", "word": "சாகித்தியம்"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"alsoValid": ["கைவாக்கு", "வாழ்க்கை"], "grid": [["ங்", "கை", "சி", "செ", "க்", "வ", "ரு", "வா"], ["ன", "வா", "உ", "ம்", "மா", "கு", "உ", "றி"], ["க்", "க்", "ரு", "ம", "று", "றி", "செ", "நெ"], ["சா", "கு", "வொ", "ல்", "க்", "ள்", "ம்", "கை"], ["வ", "வ", "ளி", "ம்", "செ", "வா", "ர", "க்"], ["ல்", "ங்", "கி", "ளி", "ம்", "று", "சா", "ழ்"], ["ர", "கி", "நெ", "ழ்", "ள்", "சி", "ன", "வா"], ["உ", "வா", "வொ", "வா", "ன", "ம", "மா", "ம்"]], "targets": [{"direction": "down", "meaning": "கொள்கை எதுவும் பற்றிக் கவலைப்படாமல் ஒரு கட்சிக்குத் தொடர்ந்து வாக்களிக்கும் மக்கள் கூட்டம்", "start": {"col": 1, "row": 1}, "word": "வாக்குவங்கி"}, {"direction": "up", "meaning": "பழக்கவழக்கம்", "start": {"col": 7, "row": 6}, "word": "வாழ்க்கைநெறி"}, {"direction": "up", "meaning": "சிற்பநூல் முப்பதிரண்டனுள் ஒன்று", "start": {"col": 6, "row": 7}, "word": "மானசாரம்"}, {"direction": "down", "meaning": "கண்ணாடி முதலியவற்றிற் காணும் நிழல்", "start": {"col": 2, "row": 1}, "word": "உருவொளி"}, {"direction": "up", "meaning": "கைவாள்", "start": {"col": 5, "row": 6}, "word": "சிறுவாள்"}, {"direction": "down", "meaning": "ஐயா", "start": {"col": 3, "row": 0}, "word": "செம்மல்"}]}}
+  ],
+  "version": "2026-08-17"
+}
