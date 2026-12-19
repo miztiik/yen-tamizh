@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-25",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: செ"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: நெருக்கமாக அடர்ந்த"}], "meaning": "நெருக்கமாக அடர்ந்த", "reveal": 0, "tiles": ["றி", "த", "ந்", "செ"], "timeLimitSec": 0, "translationEn": "agglomerate", "word": "செறிந்த"}},
+    {"difficulty": "medium", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [3], "choices": ["ச", "கி", "கூ", "ய", "சூ", "நே", "வை", "து"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: அத்துவிதம்"}], "meaning": "அத்துவிதம்", "word": "ஏகத்துவம்"}},
+    {"difficulty": "hard", "gameId": "crossword", "packId": "ta-core", "payload": {"cols": 5, "entries": [{"clue": "தடவிப்போக்குதல்", "direction": "across", "number": 3, "start": {"col": 0, "row": 1}, "word": "துடைத்தல்"}, {"clue": "அழகிய மன்மதன்; காமன்", "direction": "across", "number": 4, "start": {"col": 0, "row": 3}, "word": "சுகுமாரன்"}, {"clue": "ஆப்பிரிக்கா காடுகளில் காணப்படும் ஒரு வகை வனவிலங்கு", "direction": "across", "number": 5, "start": {"col": 0, "row": 5}, "word": "சிம்பன்சி"}, {"clue": "உத்தராட நாள்", "direction": "down", "number": 1, "start": {"col": 1, "row": 0}, "word": "கடைக்குளம்"}, {"clue": "பிராமணன், வேதங் கரைகண்டவன்", "direction": "down", "number": 2, "start": {"col": 3, "row": 0}, "word": "வேதபாரகன்"}], "rows": 6}}
+  ],
+  "version": "2026-08-17"
+}
