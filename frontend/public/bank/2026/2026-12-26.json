@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-26",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 1, "kind": "category", "text": "வகை: கலை"}, {"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: பா"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: இசை"}], "meaning": "இசை", "reveal": 0, "tiles": ["ட்", "பா", "டு"], "timeLimitSec": 0, "translationEn": "ditty", "word": "பாட்டு"}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: பிரமன்"}], "meaning": "பிரமன்", "word": "கமலாலயன்"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"alsoValid": ["பாட்டன்", "பாதகம்"], "grid": [["ச", "ழ்", "தா", "தா", "மு", "ம்", "கு", "ட"], ["ழ", "ட்", "கு", "ழ்", "மூ", "ண", "ன்", "ல"], ["பா", "ம்", "ரோ", "கு", "பி", "ட்", "ல்", "ம்"], ["லி", "ண", "க", "ழ", "வ", "ப்", "ன", "க"], ["பு", "ச", "ம்", "ல்", "வ", "த", "ம்", "த"], ["பு", "ட்", "ட்", "கு", "ல", "பி", "ம்", "பா"], ["ப்", "ரோ", "ப்", "மூ", "லி", "ன", "கு", "லி"], ["ன", "பு", "ன்", "ட", "ட்", "பா", "ப்", "மு"]], "targets": [{"direction": "up", "meaning": "மந்திரஞ்செல்லி நீர்தெளிக்கை", "start": {"col": 1, "row": 7}, "word": "புரோட்சணம்"}, {"direction": "left", "meaning": "கொள்ளுப்பாட்டன்", "start": {"col": 7, "row": 7}, "word": "முப்பாட்டன்"}, {"direction": "down", "meaning": "தாழ்ந்த கூந்தலையுடையவள் பெண்", "start": {"col": 3, "row": 0}, "word": "தாழ்குழல்"}, {"direction": "up-right", "meaning": "நிதி", "start": {"col": 3, "row": 6}, "word": "மூலதனம்"}, {"direction": "down-left", "meaning": "கம்பி", "start": {"col": 7, "row": 3}, "word": "கம்பிலி"}, {"direction": "down-left", "meaning": "அறை", "start": {"col": 4, "row": 4}, "word": "வகுப்பு"}]}}
+  ],
+  "version": "2026-08-17"
+}
