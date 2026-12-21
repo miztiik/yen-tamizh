@@ -1,0 +1,22 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-27",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: அ"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: அக்கினி"}], "meaning": "அக்கினி", "reveal": 0, "tiles": ["ல்", "அ", "ன"], "timeLimitSec": 0, "translationEn": "burning-glass", "word": "அனல்"}},
+    {"difficulty": "medium", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: ச"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: சீந்திற்கொடி"}], "meaning": "சீந்திற்கொடி", "reveal": 0, "tiles": ["சீ", "வி", "ஞ்", "ச"], "timeLimitSec": 0, "translationEn": "arcanum", "word": "சஞ்சீவி"}},
+    {"difficulty": "hard", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [4, 5], "choices": ["பூ", "ரை", "வை", "க", "ரி", "வு", "ர", "தா"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: நதிக்கரை"}], "meaning": "நதிக்கரை", "translationEn": "Riverbank", "word": "ஆற்றங்கரை"}}
+  ],
+  "theme": "theme-nature",
+  "version": "2026-08-17"
+}
