@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-29",
+  "items": [
+    {"difficulty": "easy", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [2], "choices": ["அ", "ஞ்", "சோ", "ய", "பீ", "தொ", "னே", "றெ"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: ஆண்மை"}], "meaning": "ஆண்மை", "translationEn": "energy", "word": "வீரியம்"}},
+    {"difficulty": "medium", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["வா", "க்", "மௌ", "ணீ", "கூ", "சை", "ற்", "ம்"], "rungs": [{"meaning": "தொடைச்சந்து", "word": "அலகா"}, {"meaning": "பஞ்சகாலம்", "word": "அகாலம்"}, {"meaning": "கடந்து போன அந்தக் காலம்", "word": "அக்காலம்"}], "timeLimitSec": 0}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"alsoValid": ["அலம்பு"], "grid": [["ர்", "ம்", "ய", "டி", "ட்", "தொ", "அ", "வு"], ["ம்", "ம்", "மு", "மு", "ற", "ய", "ர்", "ய"], ["ரு", "ல", "ற", "ற்", "வ", "ரி", "ப", "க"], ["யா", "ரி", "டி", "வு", "ர்", "ய", "உ", "அ"], ["சா", "ம்", "பு", "ல", "ன்", "நே", "டி", "ல"], ["க", "ரு", "மு", "கை", "கை", "மி", "ரு", "ம்"], ["நே", "மி", "உ", "ரி", "க", "யா", "அ", "பு"], ["ப", "தொ", "ட்", "ற்", "ய", "ன்", "வ", "சா"]], "targets": [{"direction": "down", "meaning": "ஒரு அழகி", "start": {"col": 7, "row": 3}, "word": "அலம்புசா"}, {"direction": "left", "meaning": "ஒரு நாடு", "start": {"col": 5, "row": 0}, "word": "தொட்டியம்"}, {"direction": "left", "meaning": "அனுதாபமற்ற", "start": {"col": 6, "row": 2}, "word": "பரிவற்ற"}, {"direction": "left", "meaning": "அதிகரிப்பு", "start": {"col": 6, "row": 3}, "word": "உயர்வு"}, {"direction": "right", "meaning": "சாதிமல்லிகை", "start": {"col": 0, "row": 5}, "word": "கருமுகை"}, {"direction": "down", "meaning": "சக்கரப்படை உடையவனான திருமால்", "start": {"col": 5, "row": 4}, "word": "நேமியான்"}]}}
+  ],
+  "version": "2026-08-17"
+}
