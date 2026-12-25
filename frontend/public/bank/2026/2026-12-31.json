@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2026-12-31",
+  "items": [
+    {"difficulty": "easy", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["ய", "தொ", "து", "வி", "ஓ", "றோ", "கை", "கீ"], "rungs": [{"meaning": "அடை", "word": "செய்"}, {"alsoValid": ["செய்ய"], "meaning": "உடன்படிக்கை", "word": "செய்கை"}, {"meaning": "பிடி", "word": "கைதுசெய்"}], "timeLimitSec": 0}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: தேவாமுதம், சாவாமருந்து; தேவர் உணவு; தேவருணவு"}], "meaning": "தேவாமுதம், சாவாமருந்து; தேவர் உணவு; தேவருணவு", "translationEn": "ambrosia", "word": "தேவாமிர்தம்"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"grid": [["வ", "ரை", "சி", "ஞ்", "கா", "னா", "த", "க"], ["ட்", "பா", "ஐ", "ரை", "வி", "வி", "ந்", "பா"], ["சி", "ணி", "க", "ய", "னா", "த", "ட", "கி"], ["கா", "னீ", "ஐ", "பா", "ரு", "கி", "மா", "ந்"], ["ம்", "ய", "ஞ்", "வ", "ரு", "ர்", "ங்", "ணி"], ["ணி", "ம்", "ர்", "கி", "ங்", "ட", "ட்", "கி"], ["வ", "ம்", "த", "மா", "ணி", "வ", "ஆ", "னீ"], ["ய", "ங்", "த", "ணி", "ம்", "ஆ", "வ", "ய"]], "targets": [{"direction": "left", "meaning": "ஆடிக்கு பின்பு வரும் தமிழ்மாதம்", "start": {"col": 6, "row": 6}, "word": "ஆவணிமாதம்"}, {"direction": "down-left", "meaning": "பதினெட்டுத் தேவசாதியுள் ஒரு வகையார்", "start": {"col": 7, "row": 0}, "word": "கந்தருவர்"}, {"direction": "left", "meaning": "கிடங்கு", "start": {"col": 7, "row": 5}, "word": "கிட்டங்கி"}, {"direction": "down", "meaning": "பாணினி இயற்றிய வடமொழி வியாகரணம்", "start": {"col": 1, "row": 1}, "word": "பாணினீயம்"}, {"direction": "up-right", "meaning": "ஐயமறுத்தல் வினா", "start": {"col": 2, "row": 3}, "word": "ஐயவினா"}, {"direction": "left", "meaning": "எட்டிமரம்", "start": {"col": 4, "row": 0}, "word": "காஞ்சிரை"}]}}
+  ],
+  "version": "2026-08-17"
+}
