@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2027-01-02",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 1, "kind": "category", "text": "வகை: தொழில்"}, {"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: ஆ"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: இடையர்"}], "meaning": "இடையர்", "reveal": 0, "tiles": ["ர்", "ஆ", "ய"], "timeLimitSec": 0, "translationEn": "herd", "word": "ஆயர்"}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: பகற்கனா"}], "meaning": "பகற்கனா", "translationEn": "cloud-catle", "word": "பகற்கனவு"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"grid": [["ம", "வ", "ச்", "பொ", "பொ", "து", "வெ", "த்"], ["ந்", "ள", "வ", "வா", "ரு", "ம்", "தா", "சோ"], ["யோ", "மி", "ம்", "ன", "ளா", "ந்", "ர்", "சோ"], ["ள்", "று", "சோ", "ச்", "ள", "சோ", "தா", "று"], ["ளா", "ர்", "ம்", "சோ", "த", "வா", "சி", "ர்"], ["ம்", "வ", "து", "த்", "சி", "வ", "வி", "ர்"], ["வா", "ம", "ன", "ம்", "வெ", "ள்", "ளா", "வி"], ["வி", "த", "மி", "யோ", "ர்", "வ", "ரு", "தா"]], "targets": [{"direction": "left", "meaning": "அட்டமாசித்திகளில் எட்டாம் திறன் வசித்துவம்", "start": {"col": 5, "row": 5}, "word": "வசித்துவம்"}, {"direction": "left", "meaning": "சோளக்கூழ்", "start": {"col": 5, "row": 3}, "word": "சோளச்சோறு"}, {"direction": "down-right", "meaning": "பகைவர்", "start": {"col": 3, "row": 0}, "word": "பொருந்தார்"}, {"direction": "right", "meaning": "தனித்து இருப்போர்", "start": {"col": 1, "row": 7}, "word": "தமியோர்"}, {"direction": "right", "meaning": "குறள்வடிவம்", "start": {"col": 0, "row": 6}, "word": "வாமனம்"}, {"direction": "right", "meaning": "ஆடையை வெளுக்க உதவும் நீராவி", "start": {"col": 4, "row": 6}, "word": "வெள்ளாவி"}]}}
+  ],
+  "version": "2026-08-17"
+}
