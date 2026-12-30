@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2027-01-05",
+  "items": [
+    {"difficulty": "easy", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["நோ", "வு", "ண்", "ச", "ஆ", "ட்", "வ", "வி"], "rungs": [{"meaning": "அகத்துக்காரி", "word": "தடை"}, {"alsoValid": ["தட்டை", "தவடை", "தவுடை"], "meaning": "கழல்", "word": "தண்டை"}, {"alsoValid": ["ஆதண்டை", "விதண்டை"], "meaning": "பேருடுக்கை", "word": "தவண்டை"}], "timeLimitSec": 0}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: அறிவாற்றல்"}], "meaning": "அறிவாற்றல்", "translationEn": "discretion", "word": "புத்திகூர்மை"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"alsoValid": ["கப்பல்", "குட்டம்"], "grid": [["ப", "ட்", "யு", "ஒ", "ம", "ச", "க", "வ"], ["ஒ", "று", "ப்", "பு", "ங்", "ம", "ப்", "ரு"], ["க", "று", "வெ", "ப", "க", "ச", "பு", "யு"], ["ப்", "கு", "ண்", "ப", "ள", "து", "ப்", "ரி"], ["ப", "டை", "கு", "ரி", "ன்", "த்", "ம்", "வ"], ["ல்", "ட", "ட்", "ம்", "ங்", "ச", "ண்", "ள"], ["ப", "க", "ட", "த", "த்", "த", "வெ", "ப்"], ["டை", "ன்", "ம்", "வெ", "ல்", "ச", "ரு", "து"]], "targets": [{"direction": "down", "meaning": "கப்பல் படையோடு தொடர்புடைய", "start": {"col": 0, "row": 2}, "word": "கப்பல்படை"}, {"direction": "down", "meaning": "வெண்குஷ்டம்", "start": {"col": 2, "row": 2}, "word": "வெண்குட்டம்"}, {"direction": "up", "meaning": "ஆன்மா", "start": {"col": 5, "row": 7}, "word": "சதசத்து"}, {"direction": "down", "meaning": "மங்கலன்", "start": {"col": 4, "row": 0}, "word": "மங்களன்"}, {"direction": "right", "meaning": "அடக்குகை", "start": {"col": 0, "row": 1}, "word": "ஒறுப்பு"}, {"direction": "up", "meaning": "கணினிப் பயன்பாடு: ஒரு வரியை உருவாக்கத் தேவையான எழுத்து, இடைவெளி, எண், அல்லது சிறப்புக் குறியீடுகளை குறிக்கும்", "start": {"col": 7, "row": 4}, "word": "வரியுரு"}]}}
+  ],
+  "version": "2026-08-17"
+}
