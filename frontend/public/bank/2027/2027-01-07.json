@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2027-01-07",
+  "items": [
+    {"difficulty": "easy", "gameId": "anagram", "packId": "ta-core", "payload": {"attempts": 3, "hints": [{"cost": 1, "kind": "category", "text": "வகை: கலை"}, {"cost": 2, "kind": "first-ezhuthu", "text": "முதல் எழுத்து: உ"}, {"cost": 3, "kind": "meaning", "text": "பொருள்: உருவகம்"}], "meaning": "உருவகம்", "reveal": 0, "tiles": ["உ", "மை", "வ"], "timeLimitSec": 0, "translationEn": "simile", "word": "உவமை"}},
+    {"difficulty": "medium", "gameId": "wordle", "packId": "ta-core", "payload": {"attempts": 8, "meaning": "பேலியோசோயிக்கு ஊழியின் 6 புவியியல் காலங்களில் முதலாவது காலமாகும். இற்றைக்கு 542 மில்லியன் ஆண்டுகள் முதல் தொடக்கம் 490 மில்லியன் ஆண்டுகள் வரையான கேம்பிரியன் காலம் என அழைக்கப்படுகிறது. பேர்மியன் காலத்துள் கீழ், நடு, புரோசியன் சாகப்தங்கள் காணப்படுகின்றன", "translationEn": "cambrian", "word": "கேம்பிரியன்"}},
+    {"difficulty": "hard", "gameId": "word-search", "packId": "ta-core", "payload": {"alsoValid": ["அன்னிய", "இளகம்", "கசாயம்", "களகம்"], "grid": [["லு", "ய", "மா", "ரா", "ம்", "ன்", "கா", "மே"], ["மா", "த", "த", "டு", "ரா", "ரா", "ம்", "ல்"], ["ர", "க", "ம", "சா", "சி", "னி", "இ", "அ"], ["க", "ரா", "சி", "ல்", "கா", "க", "ள", "ம்"], ["ம்", "ட்", "ல்", "ம", "ரா", "இ", "க", "ய"], ["க", "மே", "லு", "த", "டு", "ள", "இ", "சா"], ["ர்", "மே", "ட்", "ர", "க", "க", "ரா", "க"], ["ர்", "ய", "னி", "ன்", "அ", "ம்", "லு", "டு"]], "targets": [{"direction": "left", "meaning": "வேற்று நாட்டைச் சேர்ந்தவர்", "start": {"col": 4, "row": 7}, "word": "அன்னியர்"}, {"direction": "up-right", "meaning": "கட்சியற்ற", "start": {"col": 0, "row": 5}, "word": "கட்சிசாரா"}, {"direction": "left", "meaning": "இறால் மீன், வெள்ளிறால், தேன்கூடு, எருது", "start": {"col": 5, "row": 4}, "word": "இராமல்"}, {"direction": "right", "meaning": "எக்காளம்", "start": {"col": 4, "row": 3}, "word": "காகளம்"}, {"direction": "down", "meaning": "சாவு", "start": {"col": 0, "row": 1}, "word": "மாரகம்"}, {"direction": "right", "meaning": "இரண்டில் மேலுள்ள உதடு; ஓட்டம்; மேல்வாயிதழ்", "start": {"col": 1, "row": 5}, "word": "மேலுதடு"}]}}
+  ],
+  "version": "2026-08-17"
+}
