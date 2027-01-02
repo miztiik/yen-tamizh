@@ -1,0 +1,21 @@
+{
+  "changelog": [
+    {
+      "change": "Added the optional theme slug to a day.",
+      "version": "2026-08-17",
+      "why": "Row 15 - a themed day draws every slot from one theme's wordlist, and the shell can only announce that if the day says so. The SLUG travels rather than the Tamil label, because the label is copy the shell already reads and a baked label could only be corrected by a rebuild. Absent means an ordinary day, so every day baked before this still validates unchanged."
+    },
+    {
+      "change": "Initial baked daily playlist.",
+      "version": "2026-08-13",
+      "why": "Row 13 - the first committed day of the puzzle bank."
+    }
+  ],
+  "date": "2027-01-08",
+  "items": [
+    {"difficulty": "easy", "gameId": "missing-letters", "packId": "ta-core", "payload": {"attempts": 3, "blanks": [1], "choices": ["ரு", "தே", "கி", "சோ", "தை", "ரெ", "போ", "ழை"], "hints": [{"cost": 3, "kind": "meaning", "text": "பொருள்: விழா நாள்"}], "meaning": "விழா நாள்", "translationEn": "Candlemas", "word": "திருநாள்"}},
+    {"difficulty": "medium", "gameId": "word-ladder", "packId": "ta-core", "payload": {"choices": ["சா", "ணை", "வ", "வை", "ம", "ளி", "ணி", "ண்"], "rungs": [{"meaning": "ஆனை", "word": "கயம்"}, {"alsoValid": ["கசாயம்", "கணையம்", "களியம்", "கவயம்", "யமகம்", "வையகம்"], "meaning": "<!---# குறியீட்டிற்கு அடுத்து, தமிழில் விளக்கம் எழுதி", "word": "கணியம்"}, {"meaning": "கௌரவம்", "word": "கண்ணியம்"}], "timeLimitSec": 0}},
+    {"difficulty": "hard", "gameId": "crossword", "packId": "ta-core", "payload": {"cols": 5, "entries": [{"clue": "வேள்வியில் குடிக்கும் சோமச்சாறு", "direction": "across", "number": 3, "start": {"col": 0, "row": 1}, "word": "சோமபானம்"}, {"clue": "ஒருவகைத் தேர் வீரன்", "direction": "across", "number": 4, "start": {"col": 0, "row": 3}, "word": "அதிரதன்"}, {"clue": "(வாக்கியப் பயன்பாடு) ! எனக்கு பயமாக இருக்கிறது", "direction": "across", "number": 5, "start": {"col": 0, "row": 5}, "word": "அம்மாடியோ"}, {"clue": "பெண் பூப்படைதல்", "direction": "down", "number": 1, "start": {"col": 1, "row": 0}, "word": "சாமத்தியம்"}, {"clue": "பொற்சிவிகை; பொன்னால் ஆன பல்லக்கு", "direction": "down", "number": 2, "start": {"col": 3, "row": 0}, "word": "கனகதண்டி"}], "rows": 6}}
+  ],
+  "version": "2026-08-17"
+}
